@@ -1,0 +1,19 @@
+# EDUU (Karlsruhe UAC) -> LFEE (Reims ACC)
+# Arrivals
+
+[[agreements]]
+cop = "LUPEN"
+level = 340
+ades = ["LFPG", "LFPO", "LFPB", "LFOB"]
+from_sector = "ed/SLN"
+to_sector = "lf/XE"
+remarks = "FL340 or below"
+
+# Departures
+
+[[agreements]]
+cop = "LUPEN"
+level = 350
+ades = ["LFPG", "LFPO", "LFPB", "LFOB"]
+from_sector = "ed/SLN"
+to_sector = "lf/KE"
